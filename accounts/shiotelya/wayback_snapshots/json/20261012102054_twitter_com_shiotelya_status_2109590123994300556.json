@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108987384490758144",
+        "3_2108987393093357568"
+      ],
+      "media_source_tweet_id": [
+        "2108987400345276467",
+        "2108987400345276467"
+      ]
+    },
+    "author_id": "2090477816462893056",
+    "conversation_id": "2109590123994300556",
+    "created_at": "2026-10-12T10:20:54.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T11:20:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109590123994300556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2082842023049216000",
+          "start": 3,
+          "username": "2_haru_ovo"
+        },
+        {
+          "end": 41,
+          "id": "2082842023049216000",
+          "start": 30,
+          "username": "2_haru_ovo"
+        },
+        {
+          "end": 56,
+          "id": "2108943274295939073",
+          "start": 43,
+          "username": "tuantuan_oxo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nlb90wk13O",
+          "end": 80,
+          "expanded_url": "https://x.com/2_haru_ovo/status/2108987400345276467/photo/1",
+          "media_key": "3_2108987384490758144",
+          "start": 57,
+          "url": "https://t.co/nlb90wk13O"
+        },
+        {
+          "display_url": "pic.x.com/nlb90wk13O",
+          "end": 80,
+          "expanded_url": "https://x.com/2_haru_ovo/status/2108987400345276467/photo/1",
+          "media_key": "3_2108987393093357568",
+          "start": 57,
+          "url": "https://t.co/nlb90wk13O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109590123994300556",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108987384490758144"
+      },
+      {
+        "media_key": "3_2108987393093357568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108987400345276467",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @2_haru_ovo: 欧尼欧巴求转发呀谢谢你们\n左@2_haru_ovo\n右@tuantuan_oxo https://t.co/nlb90wk13O"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2108987384490758144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSg2jBaEAAUbqm.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2108987393093357568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSg3DEbUAAjRg1.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108987384490758144",
+            "3_2108987393093357568"
+          ],
+          "media_source_tweet_id": [
+            "2108987400345276467",
+            "2108987400345276467"
+          ]
+        },
+        "author_id": "2090477816462893056",
+        "conversation_id": "2109590123994300556",
+        "created_at": "2026-10-12T10:20:54.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:20:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109590123994300556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2082842023049216000",
+              "start": 3,
+              "username": "2_haru_ovo"
+            },
+            {
+              "end": 41,
+              "id": "2082842023049216000",
+              "start": 30,
+              "username": "2_haru_ovo"
+            },
+            {
+              "end": 56,
+              "id": "2108943274295939073",
+              "start": 43,
+              "username": "tuantuan_oxo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nlb90wk13O",
+              "end": 80,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2108987400345276467/photo/1",
+              "media_key": "3_2108987384490758144",
+              "start": 57,
+              "url": "https://t.co/nlb90wk13O"
+            },
+            {
+              "display_url": "pic.x.com/nlb90wk13O",
+              "end": 80,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2108987400345276467/photo/1",
+              "media_key": "3_2108987393093357568",
+              "start": 57,
+              "url": "https://t.co/nlb90wk13O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109590123994300556",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108987384490758144"
+          },
+          {
+            "media_key": "3_2108987393093357568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108987400345276467",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @2_haru_ovo: 欧尼欧巴求转发呀谢谢你们\n左@2_haru_ovo\n右@tuantuan_oxo https://t.co/nlb90wk13O"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108987384490758144",
+            "3_2108987393093357568"
+          ]
+        },
+        "author_id": "2082842023049216000",
+        "conversation_id": "2108987400345276467",
+        "created_at": "2026-10-10T18:25:53.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T19:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108987400345276467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 25,
+              "id": "2082842023049216000",
+              "start": 14,
+              "username": "2_haru_ovo"
+            },
+            {
+              "end": 40,
+              "id": "2108943274295939073",
+              "start": 27,
+              "username": "tuantuan_oxo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nlb90wk13O",
+              "end": 64,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2108987400345276467/photo/1",
+              "media_key": "3_2108987384490758144",
+              "start": 41,
+              "url": "https://t.co/nlb90wk13O"
+            },
+            {
+              "display_url": "pic.x.com/nlb90wk13O",
+              "end": 64,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2108987400345276467/photo/1",
+              "media_key": "3_2108987393093357568",
+              "start": 41,
+              "url": "https://t.co/nlb90wk13O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108987400345276467",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108987384490758144"
+          },
+          {
+            "media_key": "3_2108987393093357568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2497,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "欧尼欧巴求转发呀谢谢你们\n左@2_haru_ovo\n右@tuantuan_oxo https://t.co/nlb90wk13O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T16:36:07.000Z",
+        "description": "🚪2000\n地雷｜od｜精神病\n成分相同會直fo 打擾抱歉/介意可以dm和我講",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/shiotelya0319",
+                "end": 23,
+                "expanded_url": "https://t.me/shiotelya0319",
+                "start": 0,
+                "url": "https://t.co/t9s71y1BO1"
+              }
+            ]
+          }
+        },
+        "id": "2090477816462893056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109590123994300556",
+        "name": "小鹽",
+        "pinned_tweet_id": "2106812954360545772",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090478122449993734/Zc9oLXrB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 201,
+          "like_count": 1328,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 370
+        },
+        "url": "https://t.co/t9s71y1BO1",
+        "username": "shiotelya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T14:54:13.000Z",
+        "description": "=haru小椿 备用@3_haru_ovo \nメンへラ 双相 精神状态低下 \n🚪30纯绿 打钱和互fo以外的dm🚫\nthe best @tuantuan_oxo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "3_haru_ovo"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "tuantuan_oxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/haruru66875",
+                "end": 23,
+                "expanded_url": "https://ngl.link/haruru66875",
+                "start": 0,
+                "url": "https://t.co/bqC9cQ2lgD"
+              }
+            ]
+          }
+        },
+        "id": "2082842023049216000",
+        "is_identity_verified": false,
+        "location": "长期接塔罗 20一问200包月 需要请dm",
+        "most_recent_tweet_id": "2109566993632502019",
+        "name": "未成椿",
+        "pinned_tweet_id": "2109518650285932705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082842023049216000/1790053886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109518440394551296/3c_OUlhe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 105,
+          "like_count": 407,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 803
+        },
+        "url": "https://t.co/bqC9cQ2lgD",
+        "username": "2_haru_ovo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-10T15:31:49.000Z",
+        "description": "团团 餐券女\n大部分时间都在发呆，喜欢听歌，听得很杂，很迷茫，每天都在焦虑未来\n全世界最好的💕@2_haru_ovo\n互关私信即可",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 47,
+                "username": "2_haru_ovo"
+              }
+            ]
+          }
+        },
+        "id": "2108943274295939073",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109581931621052722",
+        "name": "tuantuan_oxo",
+        "pinned_tweet_id": "2108987163597733932",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108943274295939073/1791651689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108986671241089024/2MMgH3Kk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 77,
+          "like_count": 262,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 38
+        },
+        "url": "",
+        "username": "tuantuan_oxo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

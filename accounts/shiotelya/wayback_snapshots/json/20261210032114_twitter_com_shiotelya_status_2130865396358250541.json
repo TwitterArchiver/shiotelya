@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2090477816462893056",
+    "conversation_id": "2130865396358250541",
+    "created_at": "2026-12-10T03:21:14.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T04:21:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130865396358250541"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/7ku1io/status/…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/7ku1io/status/2127631298869227872",
+          "start": 15,
+          "url": "https://t.co/VuMaiIHWUB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130865396358250541",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127631298869227872",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "這我老婆 你們約他他快餓死了 https://t.co/VuMaiIHWUB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1472,
+        "media_key": "3_2127631292452028416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbdY0ebwAAIMWE.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090477816462893056",
+        "conversation_id": "2130865396358250541",
+        "created_at": "2026-12-10T03:21:14.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T04:21:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130865396358250541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/7ku1io/status/…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/7ku1io/status/2127631298869227872",
+              "start": 15,
+              "url": "https://t.co/VuMaiIHWUB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130865396358250541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127631298869227872",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "這我老婆 你們約他他快餓死了 https://t.co/VuMaiIHWUB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127631292452028416"
+          ]
+        },
+        "author_id": "1950078434434265088",
+        "conversation_id": "2127631298869227872",
+        "created_at": "2026-12-01T05:10:05.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:10:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127631298869227872"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qvdfMVMKd1",
+              "end": 43,
+              "expanded_url": "https://x.com/7ku1io/status/2127631298869227872/photo/1",
+              "media_key": "3_2127631292452028416",
+              "start": 20,
+              "url": "https://t.co/qvdfMVMKd1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127631298869227872",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127631292452028416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1090,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "爸爸們可以約我嗎抖內我也可以我好窮呀🥺 https://t.co/qvdfMVMKd1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T16:36:07.000Z",
+        "description": "🚪2000\n地雷｜od｜精神病\n經常碎碎念，訊息不一定回有時候沒看到\n有接約會服務 可訊息詢問",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/shiotelya0319",
+                "end": 23,
+                "expanded_url": "https://t.me/shiotelya0319",
+                "start": 0,
+                "url": "https://t.co/t9s71y13Yt"
+              }
+            ]
+          }
+        },
+        "id": "2090477816462893056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130865396358250541",
+        "name": "小鹽",
+        "pinned_tweet_id": "2106812954360545772",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090478122449993734/Zc9oLXrB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1248,
+          "following_count": 179,
+          "like_count": 1277,
+          "listed_count": 1,
+          "media_count": 19,
+          "tweet_count": 351
+        },
+        "url": "https://t.co/t9s71y13Yt",
+        "username": "shiotelya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-29T06:18:37.000Z",
+        "description": "卡歐嚕叫我歐嚕就好\n前身是yunaゆうな以前不接現在復出了\n座標北部不會去其他地方\n不接非綠問我非綠雞巴會爛掉",
+        "id": "1950078434434265088",
+        "is_identity_verified": false,
+        "location": "歌舞伎町",
+        "most_recent_tweet_id": "2130865295887860019",
+        "name": "かおる",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1950078434434265088/1790826671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127353649643012096/O9FPIcQE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 6,
+          "like_count": 150,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "7ku1io",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

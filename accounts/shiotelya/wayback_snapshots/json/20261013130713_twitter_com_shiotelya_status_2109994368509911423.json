@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2090477816462893056",
+    "conversation_id": "2109994368509911423",
+    "created_at": "2026-10-13T13:07:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T14:07:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109994368509911423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1830891290512523264",
+          "start": 3,
+          "username": "Mosasho0819"
+        }
+      ],
+      "urls": [
+        {
+          "description": "A blog about technology, design and startups from a designer who codes.",
+          "display_url": "paulstamatiou.com",
+          "end": 139,
+          "expanded_url": "http://paulstamatiou.com",
+          "start": 125,
+          "status": 200,
+          "title": "Paul Stamatiou",
+          "unwound_url": "https://paulstamatiou.com/",
+          "url": "https://t.co/p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109994368509911423",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109525352326553858",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mosasho0819: 新置顶\n我是牙疼 最后一个账号\n最近被限流好严重  马斯克别针对我了 \n我接任何 坐标江浙沪和北京\n关于门槛和其他在图二  抖音万粉 怕被骗可以付费验证 打视频和露脸视频 也可以要我抖音号入门  欢迎妹子互转互fo https://t.co/p…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12029,
+        "height": 1920,
+        "media_key": "13_2109525237423579137",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109525237423579137/img/gOYzgixMLRqecgt9.jpg",
+        "public_metrics": {
+          "view_count": 372
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109525237423579137/vid/avc1/320x568/pB5xubhOVUD5dhHJ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109525237423579137/vid/avc1/480x852/l_lGc4p2SEbgDXQ4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109525237423579137/pl/vhu430DYRzJjFIVy.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109525237423579137/vid/avc1/720x1280/eGEPrSHpZF2BvKuE.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109525237423579137/vid/avc1/1080x1920/GsEtMb8jA6bEHs8M.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109525237427773440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUaKBtWaoAAjKaS.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2109525237419376640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUaKBtUagAAqkNA.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090477816462893056",
+        "conversation_id": "2109994368509911423",
+        "created_at": "2026-10-13T13:07:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109994368509911423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1830891290512523264",
+              "start": 3,
+              "username": "Mosasho0819"
+            }
+          ],
+          "urls": [
+            {
+              "description": "A blog about technology, design and startups from a designer who codes.",
+              "display_url": "paulstamatiou.com",
+              "end": 139,
+              "expanded_url": "http://paulstamatiou.com",
+              "start": 125,
+              "status": 200,
+              "title": "Paul Stamatiou",
+              "unwound_url": "https://paulstamatiou.com/",
+              "url": "https://t.co/p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109994368509911423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109525352326553858",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mosasho0819: 新置顶\n我是牙疼 最后一个账号\n最近被限流好严重  马斯克别针对我了 \n我接任何 坐标江浙沪和北京\n关于门槛和其他在图二  抖音万粉 怕被骗可以付费验证 打视频和露脸视频 也可以要我抖音号入门  欢迎妹子互转互fo https://t.co/p…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109525237423579137",
+            "3_2109525237427773440",
+            "3_2109525237419376640"
+          ]
+        },
+        "author_id": "1830891290512523264",
+        "conversation_id": "2109525352326553858",
+        "created_at": "2026-10-12T06:03:31.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:03:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109525352326553858"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pnzZKUCBUq",
+              "end": 131,
+              "expanded_url": "https://x.com/Mosasho0819/status/2109525352326553858/video/1",
+              "media_key": "13_2109525237423579137",
+              "start": 108,
+              "url": "https://t.co/pnzZKUCBUq"
+            },
+            {
+              "display_url": "pic.x.com/pnzZKUCBUq",
+              "end": 131,
+              "expanded_url": "https://x.com/Mosasho0819/status/2109525352326553858/video/1",
+              "media_key": "3_2109525237427773440",
+              "start": 108,
+              "url": "https://t.co/pnzZKUCBUq"
+            },
+            {
+              "display_url": "pic.x.com/pnzZKUCBUq",
+              "end": 131,
+              "expanded_url": "https://x.com/Mosasho0819/status/2109525352326553858/video/1",
+              "media_key": "3_2109525237419376640",
+              "start": 108,
+              "url": "https://t.co/pnzZKUCBUq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109525352326553858",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109525237423579137"
+          },
+          {
+            "media_key": "3_2109525237427773440"
+          },
+          {
+            "media_key": "3_2109525237419376640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1213,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "新置顶\n我是牙疼 最后一个账号\n最近被限流好严重  马斯克别针对我了 \n我接任何 坐标江浙沪和北京\n关于门槛和其他在图二  抖音万粉 怕被骗可以付费验证 打视频和露脸视频 也可以要我抖音号入门  欢迎妹子互转互fo https://t.co/pnzZKUCBUq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T16:36:07.000Z",
+        "description": "🚪2000\n地雷｜od｜精神病\n成分相同會直fo 打擾抱歉/介意可以dm和我講",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/shiotelya0319",
+                "end": 23,
+                "expanded_url": "https://t.me/shiotelya0319",
+                "start": 0,
+                "url": "https://t.co/t9s71y1BO1"
+              }
+            ]
+          }
+        },
+        "id": "2090477816462893056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109994368509911423",
+        "name": "小鹽",
+        "pinned_tweet_id": "2106812954360545772",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090478122449993734/Zc9oLXrB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1214,
+          "following_count": 202,
+          "like_count": 1329,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 372
+        },
+        "url": "https://t.co/t9s71y1BO1",
+        "username": "shiotelya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-03T08:51:30.000Z",
+        "description": "@Eduardo51023377 防走丢 \n\n图包和防走丢在这https://t.co/AthahwRVXK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 0,
+                "username": "Eduardo51023377"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+p_hcJBhNvL9kN…",
+                "end": 54,
+                "expanded_url": "https://t.me/+p_hcJBhNvL9kNzQx",
+                "start": 31,
+                "url": "https://t.co/AthahwRVXK"
+              }
+            ]
+          }
+        },
+        "id": "1830891290512523264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109984089386467714",
+        "name": "牙疼2.0",
+        "pinned_tweet_id": "2109525352326553858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1830891290512523264/1791784363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109522576653664256/_D2awakj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 98,
+          "like_count": 7,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "Mosasho0819",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

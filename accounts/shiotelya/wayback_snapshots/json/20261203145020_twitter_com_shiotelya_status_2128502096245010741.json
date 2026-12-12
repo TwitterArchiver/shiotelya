@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128392378612645888"
+      ],
+      "media_source_tweet_id": [
+        "2128392384509796536"
+      ]
+    },
+    "author_id": "2090477816462893056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128502096245010741",
+    "created_at": "2026-12-03T14:50:20.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T15:50:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128502096245010741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2018501221393534977",
+          "start": 3,
+          "username": "1onglive_Love"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/syjKjRR6Hk",
+          "end": 63,
+          "expanded_url": "https://x.com/1onglive_Love/status/2128392384509796536/photo/1",
+          "media_key": "3_2128392378612645888",
+          "start": 40,
+          "url": "https://t.co/syjKjRR6Hk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128502096245010741",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128392378612645888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128392384509796536",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1onglive_Love: 等等的新置顶🔝\n\n想说的话都在p3和p4 https://t.co/syjKjRR6Hk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1360,
+        "media_key": "3_2128392378612645888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmRl3XbAAARPYK.jpg",
+        "width": 1179
+      },
+      {
+        "height": 765,
+        "media_key": "3_2128392378646204416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmRl3fbEAAd9nr.jpg",
+        "width": 574
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128392378654593024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmRl3hbEAAj_Dj.jpg",
+        "width": 945
+      },
+      {
+        "height": 2035,
+        "media_key": "3_2128392378654588928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmRl3hbAAAf_i7.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128392378612645888"
+          ],
+          "media_source_tweet_id": [
+            "2128392384509796536"
+          ]
+        },
+        "author_id": "2090477816462893056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128502096245010741",
+        "created_at": "2026-12-03T14:50:20.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:50:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128502096245010741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2018501221393534977",
+              "start": 3,
+              "username": "1onglive_Love"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/syjKjRR6Hk",
+              "end": 63,
+              "expanded_url": "https://x.com/1onglive_Love/status/2128392384509796536/photo/1",
+              "media_key": "3_2128392378612645888",
+              "start": 40,
+              "url": "https://t.co/syjKjRR6Hk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128502096245010741",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128392378612645888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128392384509796536",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1onglive_Love: 等等的新置顶🔝\n\n想说的话都在p3和p4 https://t.co/syjKjRR6Hk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128392378612645888",
+            "3_2128392378646204416",
+            "3_2128392378654593024",
+            "3_2128392378654588928"
+          ]
+        },
+        "author_id": "2018501221393534977",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128392384509796536",
+        "created_at": "2026-12-03T07:34:22.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:34:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128392384509796536"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/syjKjRR6Hk",
+              "end": 44,
+              "expanded_url": "https://x.com/1onglive_Love/status/2128392384509796536/photo/1",
+              "media_key": "3_2128392378612645888",
+              "start": 21,
+              "url": "https://t.co/syjKjRR6Hk"
+            },
+            {
+              "display_url": "pic.x.com/syjKjRR6Hk",
+              "end": 44,
+              "expanded_url": "https://x.com/1onglive_Love/status/2128392384509796536/photo/2",
+              "media_key": "3_2128392378646204416",
+              "start": 21,
+              "url": "https://t.co/syjKjRR6Hk"
+            },
+            {
+              "display_url": "pic.x.com/syjKjRR6Hk",
+              "end": 44,
+              "expanded_url": "https://x.com/1onglive_Love/status/2128392384509796536/photo/3",
+              "media_key": "3_2128392378654593024",
+              "start": 21,
+              "url": "https://t.co/syjKjRR6Hk"
+            },
+            {
+              "display_url": "pic.x.com/syjKjRR6Hk",
+              "end": 44,
+              "expanded_url": "https://x.com/1onglive_Love/status/2128392384509796536/photo/4",
+              "media_key": "3_2128392378654588928",
+              "start": 21,
+              "url": "https://t.co/syjKjRR6Hk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128392384509796536",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128392378612645888"
+          },
+          {
+            "media_key": "3_2128392378646204416"
+          },
+          {
+            "media_key": "3_2128392378654593024"
+          },
+          {
+            "media_key": "3_2128392378654588928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 655,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "等等的新置顶🔝\n\n想说的话都在p3和p4 https://t.co/syjKjRR6Hk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T16:36:07.000Z",
+        "description": "🚪2000\n地雷｜od｜精神病\n經常碎碎念，訊息不一定回有時候沒看到",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/shiotelya0319",
+                "end": 23,
+                "expanded_url": "https://t.me/shiotelya0319",
+                "start": 0,
+                "url": "https://t.co/t9s71y1BO1"
+              }
+            ]
+          }
+        },
+        "id": "2090477816462893056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128502096245010741",
+        "name": "小鹽",
+        "pinned_tweet_id": "2106812954360545772",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090478122449993734/Zc9oLXrB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1235,
+          "following_count": 177,
+          "like_count": 1278,
+          "listed_count": 1,
+          "media_count": 19,
+          "tweet_count": 350
+        },
+        "url": "https://t.co/t9s71y1BO1",
+        "username": "shiotelya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T01:46:16.000Z",
+        "description": "等等第八世/杭州 命若浮萍 另一个我@dengdeng_C",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 18,
+                "username": "dengdeng_C"
+              }
+            ]
+          }
+        },
+        "id": "2018501221393534977",
+        "is_identity_verified": false,
+        "location": "杭州",
+        "most_recent_tweet_id": "2128454298464096312",
+        "name": "等等（可验证）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018501221393534977/1780230127",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059616436331651072/FWTnGIaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 801,
+          "following_count": 15,
+          "like_count": 74,
+          "listed_count": 2,
+          "media_count": 18,
+          "tweet_count": 221
+        },
+        "url": "",
+        "username": "1onglive_Love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

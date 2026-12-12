@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2097360056870109184"
+      ],
+      "media_source_tweet_id": [
+        "2097360067624354176"
+      ]
+    },
+    "author_id": "2090477816462893056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109451136428294400",
+    "created_at": "2026-10-12T01:08:37.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T02:08:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109451136428294400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2092224160265326592",
+          "start": 3,
+          "username": "GriffinWilw3tk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dl82guGaIf",
+          "end": 47,
+          "expanded_url": "https://x.com/GriffinWilw3tk/status/2097360067624354176/photo/1",
+          "media_key": "3_2097360056870109184",
+          "start": 24,
+          "url": "https://t.co/dl82guGaIf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109451136428294400",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2097360056870109184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2097360067624354176",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GriffinWilw3tk: 价格表 https://t.co/dl82guGaIf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2097360056870109184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRtR3APWAAAxt0N.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2097360056870109184"
+          ],
+          "media_source_tweet_id": [
+            "2097360067624354176"
+          ]
+        },
+        "author_id": "2090477816462893056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109451136428294400",
+        "created_at": "2026-10-12T01:08:37.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:08:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109451136428294400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2092224160265326592",
+              "start": 3,
+              "username": "GriffinWilw3tk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dl82guGaIf",
+              "end": 47,
+              "expanded_url": "https://x.com/GriffinWilw3tk/status/2097360067624354176/photo/1",
+              "media_key": "3_2097360056870109184",
+              "start": 24,
+              "url": "https://t.co/dl82guGaIf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109451136428294400",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2097360056870109184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097360067624354176",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GriffinWilw3tk: 价格表 https://t.co/dl82guGaIf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2097360056870109184"
+          ]
+        },
+        "author_id": "2092224160265326592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2097360067624354176",
+        "created_at": "2026-09-08T16:23:01.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-08T17:23:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2097360067624354176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dl82guGaIf",
+              "end": 27,
+              "expanded_url": "https://x.com/GriffinWilw3tk/status/2097360067624354176/photo/1",
+              "media_key": "3_2097360056870109184",
+              "start": 4,
+              "url": "https://t.co/dl82guGaIf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097360067624354176",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2097360056870109184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 141,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "价格表 https://t.co/dl82guGaIf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T16:36:07.000Z",
+        "description": "🚪2000\n地雷｜od｜精神病\n成分相同會直fo 打擾抱歉/介意可以dm和我講",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/shiotelya0319",
+                "end": 23,
+                "expanded_url": "https://t.me/shiotelya0319",
+                "start": 0,
+                "url": "https://t.co/t9s71y1BO1"
+              }
+            ]
+          }
+        },
+        "id": "2090477816462893056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109451136428294400",
+        "name": "小鹽",
+        "pinned_tweet_id": "2106812954360545772",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090478122449993734/Zc9oLXrB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1203,
+          "following_count": 200,
+          "like_count": 1326,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 369
+        },
+        "url": "https://t.co/t9s71y1BO1",
+        "username": "shiotelya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-25T12:16:06.000Z",
+        "description": "线上🚪88 线上🚪188 不过🚪别私信我我只喜欢钱 求互fo",
+        "id": "2092224160265326592",
+        "is_identity_verified": false,
+        "location": "广东",
+        "most_recent_tweet_id": "2107736284760527032",
+        "name": "Griffin Wilson（互推）",
+        "pinned_tweet_id": "2097360067624354176",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097351701170683904/Sa8H76ak_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 2,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "GriffinWilw3tk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
